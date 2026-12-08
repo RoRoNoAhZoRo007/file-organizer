@@ -1,0 +1,1 @@
+File Organizer Automation This Python script helps you declutter your drive by automatically sorting files into dedicated folders based on their file type. It scans a target directory, identifies file extensions, and moves them into organized
